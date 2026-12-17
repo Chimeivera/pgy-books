@@ -6,6 +6,7 @@ body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-ser
 .top a{color:#cfe3ff;text-decoration:none;font-size:13px}
 .wrap{max-width:720px;margin:0 auto;padding:18px}
 .hero{display:flex;gap:16px;align-items:flex-start}
+.hero>div{min-width:0;overflow-wrap:anywhere}
 .cover{width:118px;min-width:118px;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.18);background:#fff}
 .nocover{width:118px;min-width:118px;height:165px;border-radius:6px;background:linear-gradient(160deg,var(--navy),var(--teal));color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-weight:700;font-size:15px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
 h1{font-size:21px;line-height:1.45;margin:0 0 8px;color:var(--navy)}
